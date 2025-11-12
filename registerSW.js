@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/chai-club-2/sw.js', { scope: '/chai-club-2/' })})}
